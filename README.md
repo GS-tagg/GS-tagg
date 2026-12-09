@@ -1,1 +1,1 @@
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GS-tagg&layout=compact)
+![Top Languages](./profile-summary-card-output/github/2-most-commit-language.svg)
