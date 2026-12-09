@@ -1,5 +1,5 @@
 import json, math, os, urllib.request
-//this is all llm slop
+
 TOKEN = os.environ["TOKEN"]
 
 def get(url):
